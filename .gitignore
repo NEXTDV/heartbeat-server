@@ -19,3 +19,6 @@ application-secret.yml
 # Logs
 *.log
 logs/
+
+# Claude Code (개인 도구 설정 — 저장소에 올리지 않음)
+.claude/
